@@ -12,34 +12,6 @@ A RESTful backend API built with **Node.js + Express.js**, featuring authenticat
 - **Validation:** Zod
 - **Password Hashing:** bcryptjs
 
-## Folder Structure
-
-```
-src/
-├── config/
-│   ├── db.js           # PostgreSQL pool connection
-│   └── initDb.js       # Table initialization script
-├── routes/
-│   ├── authRoutes.js   # Auth API routes
-│   └── dreamRoutes.js  # Dream CRUD routes
-├── middlewares/
-│   └── authMiddleware.js # JWT requireAuth middleware
-├── controllers/
-│   ├── authController.js  # HTTP handlers for auth
-│   └── dreamController.js # HTTP handlers for dreams
-├── repositories/
-│   ├── userRepository.js  # Raw DB queries for users
-│   └── dreamRepository.js # Raw DB queries for dreams
-├── services/
-│   ├── authService.js     # Auth business logic
-│   └── dreamService.js    # Dream business logic
-├── utils/
-│   └── mailer.js          # Nodemailer email utility
-└── app.js                 # Express app setup
-
-server.js                  # Entry point
-```
-
 ## Setup
 
 1. Clone the repository:
